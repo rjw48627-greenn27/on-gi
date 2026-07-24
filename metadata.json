@@ -1,0 +1,6 @@
+{
+  "name": "선생님의 마음 쉼터 - 교사 마음 위로 상담소",
+  "description": "학생, 학부모, 행정 업무로 지친 선생님을 위한 AI 심리 위로 상담, 감정 일기, 마음 다독임 편지 및 힐링 가이드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
